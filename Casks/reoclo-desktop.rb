@@ -1,8 +1,8 @@
 cask "reoclo-desktop" do
-  version "0.9.0"
-  sha256 "55cc774d594369a3e4fdce165ad32906ad17db713d7ea191c42039885bb58702"
+  version "0.10.1"
+  sha256 "e43aa64b6b49a51ffecc8a131afb98bb5d6036340b42f4df02f7990182276ab5"
 
-  url "https://github.com/reoclo/desktop/releases/download/v0.9.0/Reoclo-0.9.0.dmg"
+  url "https://github.com/reoclo/desktop/releases/download/v0.10.1/Reoclo-0.10.1.dmg"
   name "Reoclo"
   desc "Native menu bar app for Reoclo tunnels"
   homepage "https://reoclo.com"
