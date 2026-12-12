@@ -1,28 +1,28 @@
 class Reoclo < Formula
   desc "Reoclo CLI"
   homepage "https://reoclo.com"
-  version "0.127.0"
+  version "0.127.1"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/reoclo/cli/releases/download/v0.127.0/reoclo-darwin-x64"
-      sha256 "69f9e2d6688468de3a1b9d7d75dec097025c43a8d1a30cd33352c24545b82bf8"
+      url "https://github.com/reoclo/cli/releases/download/v0.127.1/reoclo-darwin-x64"
+      sha256 "34a57f7afda6d2d160f43279a296e830d31326c945970a9d15e564952ba1ebca"
     end
     on_arm do
-      url "https://github.com/reoclo/cli/releases/download/v0.127.0/reoclo-darwin-arm64"
-      sha256 "99e30e5538ab35840f99c75a8b9793bfcbd316f9adb0f308d2fe8ffe36fbb2b4"
+      url "https://github.com/reoclo/cli/releases/download/v0.127.1/reoclo-darwin-arm64"
+      sha256 "f0856701a8aeaa76a97081e535dcd4ba2c256941664b6b071b588d3c02c2d764"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/reoclo/cli/releases/download/v0.127.0/reoclo-linux-x64"
-      sha256 "6fee6b66f553e230c6318009fd64bedf790fc3c264b754891ed15116fcea2e59"
+      url "https://github.com/reoclo/cli/releases/download/v0.127.1/reoclo-linux-x64"
+      sha256 "4d58991caf72ac5c2ea4041ef185583b141cdf59ea6853df10a53188dab75514"
     end
     on_arm do
-      url "https://github.com/reoclo/cli/releases/download/v0.127.0/reoclo-linux-arm64"
-      sha256 "862446e9bdd692d3929627fc17234f57898e8b840d608acf9211c4a13ddf0b4e"
+      url "https://github.com/reoclo/cli/releases/download/v0.127.1/reoclo-linux-arm64"
+      sha256 "06bf11beb7d81e2372647432dc61c5464741790e5787c4544634af4614bcccb2"
     end
   end
 
@@ -32,7 +32,7 @@ class Reoclo < Formula
   end
 
   test do
-    assert_match(/^0.127.0$/, shell_output("#{bin}/reoclo --version").strip)
-    assert_match(/^0.127.0$/, shell_output("#{bin}/rc --version").strip)
+    assert_match(/^0.127.1$/, shell_output("#{bin}/reoclo --version").strip)
+    assert_match(/^0.127.1$/, shell_output("#{bin}/rc --version").strip)
   end
 end
